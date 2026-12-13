@@ -1,10 +1,10 @@
 {
   "metadata": {
     "username": "vikas3352",
-    "fetched_at_utc": "2026-12-12T22:18:46.535631+00:00",
-    "start_date": "2025-12-07",
-    "end_date": "2026-12-12",
-    "total_days_parsed": 371,
+    "fetched_at_utc": "2026-12-13T21:46:31.763226+00:00",
+    "start_date": "2025-12-14",
+    "end_date": "2026-12-13",
+    "total_days_parsed": 365,
     "total_weeks": 53
   },
   "stats": {
@@ -29,48 +29,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 1
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 2
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 3
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 4
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 5
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0,
-      "gh_weekday": 6
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -2254,46 +2212,15 @@
       "count": 4,
       "level": 1,
       "gh_weekday": 6
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0,
+      "level": 0,
+      "gh_weekday": 0
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      }
-    ],
     [
       {
         "date": "2025-12-14",
@@ -4217,6 +4144,19 @@
         "count": 4,
         "level": 1
       }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "level": 0
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
